@@ -1,0 +1,2 @@
+# argocd-nginx-sample
+
